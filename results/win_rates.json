@@ -1,0 +1,1178 @@
+{
+  "1": {
+    "ai_moves": 186,
+    "ai_seconds": 0.09028204600076606,
+    "ai_wins": 40,
+    "depth": 1,
+    "draws": 0,
+    "games": 40,
+    "label": "Level 1 - Beginner",
+    "last_run_seconds": 0.1,
+    "level": 1,
+    "move_log": [
+      {
+        "ai_player": "one",
+        "game": 0,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3026
+      },
+      {
+        "ai_player": "two",
+        "game": 1,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3027
+      },
+      {
+        "ai_player": "one",
+        "game": 2,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3028
+      },
+      {
+        "ai_player": "two",
+        "game": 3,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3029
+      },
+      {
+        "ai_player": "one",
+        "game": 4,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3030
+      },
+      {
+        "ai_player": "two",
+        "game": 5,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3031
+      },
+      {
+        "ai_player": "one",
+        "game": 6,
+        "moves": 9,
+        "result": "ai",
+        "seed": 3032
+      },
+      {
+        "ai_player": "two",
+        "game": 7,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3033
+      },
+      {
+        "ai_player": "one",
+        "game": 8,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3034
+      },
+      {
+        "ai_player": "two",
+        "game": 9,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3035
+      },
+      {
+        "ai_player": "one",
+        "game": 10,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3036
+      },
+      {
+        "ai_player": "two",
+        "game": 11,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3037
+      },
+      {
+        "ai_player": "one",
+        "game": 12,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3038
+      },
+      {
+        "ai_player": "two",
+        "game": 13,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3039
+      },
+      {
+        "ai_player": "one",
+        "game": 14,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3040
+      },
+      {
+        "ai_player": "two",
+        "game": 15,
+        "moves": 14,
+        "result": "ai",
+        "seed": 3041
+      },
+      {
+        "ai_player": "one",
+        "game": 16,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3042
+      },
+      {
+        "ai_player": "two",
+        "game": 17,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3043
+      },
+      {
+        "ai_player": "one",
+        "game": 18,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3044
+      },
+      {
+        "ai_player": "two",
+        "game": 19,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3045
+      },
+      {
+        "ai_player": "one",
+        "game": 20,
+        "moves": 9,
+        "result": "ai",
+        "seed": 3046
+      },
+      {
+        "ai_player": "two",
+        "game": 21,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3047
+      },
+      {
+        "ai_player": "one",
+        "game": 22,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3048
+      },
+      {
+        "ai_player": "two",
+        "game": 23,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3049
+      },
+      {
+        "ai_player": "one",
+        "game": 24,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3050
+      },
+      {
+        "ai_player": "two",
+        "game": 25,
+        "moves": 10,
+        "result": "ai",
+        "seed": 3051
+      },
+      {
+        "ai_player": "one",
+        "game": 26,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3052
+      },
+      {
+        "ai_player": "two",
+        "game": 27,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3053
+      },
+      {
+        "ai_player": "one",
+        "game": 28,
+        "moves": 9,
+        "result": "ai",
+        "seed": 3054
+      },
+      {
+        "ai_player": "two",
+        "game": 29,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3055
+      },
+      {
+        "ai_player": "one",
+        "game": 30,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3056
+      },
+      {
+        "ai_player": "two",
+        "game": 31,
+        "moves": 22,
+        "result": "ai",
+        "seed": 3057
+      },
+      {
+        "ai_player": "one",
+        "game": 32,
+        "moves": 11,
+        "result": "ai",
+        "seed": 3058
+      },
+      {
+        "ai_player": "two",
+        "game": 33,
+        "moves": 10,
+        "result": "ai",
+        "seed": 3059
+      },
+      {
+        "ai_player": "one",
+        "game": 34,
+        "moves": 11,
+        "result": "ai",
+        "seed": 3060
+      },
+      {
+        "ai_player": "two",
+        "game": 35,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3061
+      },
+      {
+        "ai_player": "one",
+        "game": 36,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3062
+      },
+      {
+        "ai_player": "two",
+        "game": 37,
+        "moves": 22,
+        "result": "ai",
+        "seed": 3063
+      },
+      {
+        "ai_player": "one",
+        "game": 38,
+        "moves": 7,
+        "result": "ai",
+        "seed": 3064
+      },
+      {
+        "ai_player": "two",
+        "game": 39,
+        "moves": 8,
+        "result": "ai",
+        "seed": 3065
+      }
+    ],
+    "random_wins": 0
+  },
+  "2": {
+    "ai_moves": 234,
+    "ai_seconds": 1.7969767470004854,
+    "ai_wins": 40,
+    "depth": 3,
+    "draws": 0,
+    "games": 40,
+    "label": "Level 2 - Easy",
+    "last_run_seconds": 1.9,
+    "level": 2,
+    "move_log": [
+      {
+        "ai_player": "one",
+        "game": 0,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4026
+      },
+      {
+        "ai_player": "two",
+        "game": 1,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4027
+      },
+      {
+        "ai_player": "one",
+        "game": 2,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4028
+      },
+      {
+        "ai_player": "two",
+        "game": 3,
+        "moves": 24,
+        "result": "ai",
+        "seed": 4029
+      },
+      {
+        "ai_player": "one",
+        "game": 4,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4030
+      },
+      {
+        "ai_player": "two",
+        "game": 5,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4031
+      },
+      {
+        "ai_player": "one",
+        "game": 6,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4032
+      },
+      {
+        "ai_player": "two",
+        "game": 7,
+        "moves": 10,
+        "result": "ai",
+        "seed": 4033
+      },
+      {
+        "ai_player": "one",
+        "game": 8,
+        "moves": 13,
+        "result": "ai",
+        "seed": 4034
+      },
+      {
+        "ai_player": "two",
+        "game": 9,
+        "moves": 10,
+        "result": "ai",
+        "seed": 4035
+      },
+      {
+        "ai_player": "one",
+        "game": 10,
+        "moves": 7,
+        "result": "ai",
+        "seed": 4036
+      },
+      {
+        "ai_player": "two",
+        "game": 11,
+        "moves": 18,
+        "result": "ai",
+        "seed": 4037
+      },
+      {
+        "ai_player": "one",
+        "game": 12,
+        "moves": 7,
+        "result": "ai",
+        "seed": 4038
+      },
+      {
+        "ai_player": "two",
+        "game": 13,
+        "moves": 10,
+        "result": "ai",
+        "seed": 4039
+      },
+      {
+        "ai_player": "one",
+        "game": 14,
+        "moves": 13,
+        "result": "ai",
+        "seed": 4040
+      },
+      {
+        "ai_player": "two",
+        "game": 15,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4041
+      },
+      {
+        "ai_player": "one",
+        "game": 16,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4042
+      },
+      {
+        "ai_player": "two",
+        "game": 17,
+        "moves": 8,
+        "result": "ai",
+        "seed": 4043
+      },
+      {
+        "ai_player": "one",
+        "game": 18,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4044
+      },
+      {
+        "ai_player": "two",
+        "game": 19,
+        "moves": 16,
+        "result": "ai",
+        "seed": 4045
+      },
+      {
+        "ai_player": "one",
+        "game": 20,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4046
+      },
+      {
+        "ai_player": "two",
+        "game": 21,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4047
+      },
+      {
+        "ai_player": "one",
+        "game": 22,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4048
+      },
+      {
+        "ai_player": "two",
+        "game": 23,
+        "moves": 8,
+        "result": "ai",
+        "seed": 4049
+      },
+      {
+        "ai_player": "one",
+        "game": 24,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4050
+      },
+      {
+        "ai_player": "two",
+        "game": 25,
+        "moves": 14,
+        "result": "ai",
+        "seed": 4051
+      },
+      {
+        "ai_player": "one",
+        "game": 26,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4052
+      },
+      {
+        "ai_player": "two",
+        "game": 27,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4053
+      },
+      {
+        "ai_player": "one",
+        "game": 28,
+        "moves": 7,
+        "result": "ai",
+        "seed": 4054
+      },
+      {
+        "ai_player": "two",
+        "game": 29,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4055
+      },
+      {
+        "ai_player": "one",
+        "game": 30,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4056
+      },
+      {
+        "ai_player": "two",
+        "game": 31,
+        "moves": 14,
+        "result": "ai",
+        "seed": 4057
+      },
+      {
+        "ai_player": "one",
+        "game": 32,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4058
+      },
+      {
+        "ai_player": "two",
+        "game": 33,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4059
+      },
+      {
+        "ai_player": "one",
+        "game": 34,
+        "moves": 11,
+        "result": "ai",
+        "seed": 4060
+      },
+      {
+        "ai_player": "two",
+        "game": 35,
+        "moves": 10,
+        "result": "ai",
+        "seed": 4061
+      },
+      {
+        "ai_player": "one",
+        "game": 36,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4062
+      },
+      {
+        "ai_player": "two",
+        "game": 37,
+        "moves": 14,
+        "result": "ai",
+        "seed": 4063
+      },
+      {
+        "ai_player": "one",
+        "game": 38,
+        "moves": 9,
+        "result": "ai",
+        "seed": 4064
+      },
+      {
+        "ai_player": "two",
+        "game": 39,
+        "moves": 12,
+        "result": "ai",
+        "seed": 4065
+      }
+    ],
+    "random_wins": 0
+  },
+  "3": {
+    "ai_moves": 229,
+    "ai_seconds": 18.25161909400009,
+    "ai_wins": 40,
+    "depth": 5,
+    "draws": 0,
+    "games": 40,
+    "label": "Level 3 - Hard",
+    "last_run_seconds": 18.3,
+    "level": 3,
+    "move_log": [
+      {
+        "ai_player": "one",
+        "game": 0,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5026
+      },
+      {
+        "ai_player": "two",
+        "game": 1,
+        "moves": 8,
+        "result": "ai",
+        "seed": 5027
+      },
+      {
+        "ai_player": "one",
+        "game": 2,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5028
+      },
+      {
+        "ai_player": "two",
+        "game": 3,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5029
+      },
+      {
+        "ai_player": "one",
+        "game": 4,
+        "moves": 23,
+        "result": "ai",
+        "seed": 5030
+      },
+      {
+        "ai_player": "two",
+        "game": 5,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5031
+      },
+      {
+        "ai_player": "one",
+        "game": 6,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5032
+      },
+      {
+        "ai_player": "two",
+        "game": 7,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5033
+      },
+      {
+        "ai_player": "one",
+        "game": 8,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5034
+      },
+      {
+        "ai_player": "two",
+        "game": 9,
+        "moves": 8,
+        "result": "ai",
+        "seed": 5035
+      },
+      {
+        "ai_player": "one",
+        "game": 10,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5036
+      },
+      {
+        "ai_player": "two",
+        "game": 11,
+        "moves": 20,
+        "result": "ai",
+        "seed": 5037
+      },
+      {
+        "ai_player": "one",
+        "game": 12,
+        "moves": 11,
+        "result": "ai",
+        "seed": 5038
+      },
+      {
+        "ai_player": "two",
+        "game": 13,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5039
+      },
+      {
+        "ai_player": "one",
+        "game": 14,
+        "moves": 11,
+        "result": "ai",
+        "seed": 5040
+      },
+      {
+        "ai_player": "two",
+        "game": 15,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5041
+      },
+      {
+        "ai_player": "one",
+        "game": 16,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5042
+      },
+      {
+        "ai_player": "two",
+        "game": 17,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5043
+      },
+      {
+        "ai_player": "one",
+        "game": 18,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5044
+      },
+      {
+        "ai_player": "two",
+        "game": 19,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5045
+      },
+      {
+        "ai_player": "one",
+        "game": 20,
+        "moves": 9,
+        "result": "ai",
+        "seed": 5046
+      },
+      {
+        "ai_player": "two",
+        "game": 21,
+        "moves": 18,
+        "result": "ai",
+        "seed": 5047
+      },
+      {
+        "ai_player": "one",
+        "game": 22,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5048
+      },
+      {
+        "ai_player": "two",
+        "game": 23,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5049
+      },
+      {
+        "ai_player": "one",
+        "game": 24,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5050
+      },
+      {
+        "ai_player": "two",
+        "game": 25,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5051
+      },
+      {
+        "ai_player": "one",
+        "game": 26,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5052
+      },
+      {
+        "ai_player": "two",
+        "game": 27,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5053
+      },
+      {
+        "ai_player": "one",
+        "game": 28,
+        "moves": 9,
+        "result": "ai",
+        "seed": 5054
+      },
+      {
+        "ai_player": "two",
+        "game": 29,
+        "moves": 10,
+        "result": "ai",
+        "seed": 5055
+      },
+      {
+        "ai_player": "one",
+        "game": 30,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5056
+      },
+      {
+        "ai_player": "two",
+        "game": 31,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5057
+      },
+      {
+        "ai_player": "one",
+        "game": 32,
+        "moves": 15,
+        "result": "ai",
+        "seed": 5058
+      },
+      {
+        "ai_player": "two",
+        "game": 33,
+        "moves": 8,
+        "result": "ai",
+        "seed": 5059
+      },
+      {
+        "ai_player": "one",
+        "game": 34,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5060
+      },
+      {
+        "ai_player": "two",
+        "game": 35,
+        "moves": 12,
+        "result": "ai",
+        "seed": 5061
+      },
+      {
+        "ai_player": "one",
+        "game": 36,
+        "moves": 9,
+        "result": "ai",
+        "seed": 5062
+      },
+      {
+        "ai_player": "two",
+        "game": 37,
+        "moves": 20,
+        "result": "ai",
+        "seed": 5063
+      },
+      {
+        "ai_player": "one",
+        "game": 38,
+        "moves": 7,
+        "result": "ai",
+        "seed": 5064
+      },
+      {
+        "ai_player": "two",
+        "game": 39,
+        "moves": 14,
+        "result": "ai",
+        "seed": 5065
+      }
+    ],
+    "random_wins": 0
+  },
+  "4": {
+    "ai_moves": 246,
+    "ai_seconds": 192.8604607309992,
+    "ai_wins": 40,
+    "depth": 7,
+    "draws": 0,
+    "games": 40,
+    "label": "Level 4 - Expert",
+    "last_run_seconds": 47.3,
+    "level": 4,
+    "move_log": [
+      {
+        "ai_player": "one",
+        "game": 0,
+        "moves": 11,
+        "result": "ai",
+        "seed": 6026
+      },
+      {
+        "ai_player": "two",
+        "game": 1,
+        "moves": 14,
+        "result": "ai",
+        "seed": 6027
+      },
+      {
+        "ai_player": "one",
+        "game": 2,
+        "moves": 7,
+        "result": "ai",
+        "seed": 6028
+      },
+      {
+        "ai_player": "two",
+        "game": 3,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6029
+      },
+      {
+        "ai_player": "one",
+        "game": 4,
+        "moves": 13,
+        "result": "ai",
+        "seed": 6030
+      },
+      {
+        "ai_player": "two",
+        "game": 5,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6031
+      },
+      {
+        "ai_player": "one",
+        "game": 6,
+        "moves": 7,
+        "result": "ai",
+        "seed": 6032
+      },
+      {
+        "ai_player": "two",
+        "game": 7,
+        "moves": 10,
+        "result": "ai",
+        "seed": 6033
+      },
+      {
+        "ai_player": "one",
+        "game": 8,
+        "moves": 17,
+        "result": "ai",
+        "seed": 6034
+      },
+      {
+        "ai_player": "two",
+        "game": 9,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6035
+      },
+      {
+        "ai_player": "one",
+        "game": 10,
+        "moves": 11,
+        "result": "ai",
+        "seed": 6036
+      },
+      {
+        "ai_player": "two",
+        "game": 11,
+        "moves": 22,
+        "result": "ai",
+        "seed": 6037
+      },
+      {
+        "ai_player": "one",
+        "game": 12,
+        "moves": 9,
+        "result": "ai",
+        "seed": 6038
+      },
+      {
+        "ai_player": "two",
+        "game": 13,
+        "moves": 16,
+        "result": "ai",
+        "seed": 6039
+      },
+      {
+        "ai_player": "one",
+        "game": 14,
+        "moves": 9,
+        "result": "ai",
+        "seed": 6040
+      },
+      {
+        "ai_player": "two",
+        "game": 15,
+        "moves": 10,
+        "result": "ai",
+        "seed": 6041
+      },
+      {
+        "ai_player": "one",
+        "game": 16,
+        "moves": 7,
+        "result": "ai",
+        "seed": 6042
+      },
+      {
+        "ai_player": "two",
+        "game": 17,
+        "moves": 24,
+        "result": "ai",
+        "seed": 6043
+      },
+      {
+        "ai_player": "one",
+        "game": 18,
+        "moves": 13,
+        "result": "ai",
+        "seed": 6044
+      },
+      {
+        "ai_player": "two",
+        "game": 19,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6045
+      },
+      {
+        "ai_player": "one",
+        "game": 20,
+        "moves": 11,
+        "result": "ai",
+        "seed": 6046
+      },
+      {
+        "ai_player": "two",
+        "game": 21,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6047
+      },
+      {
+        "ai_player": "one",
+        "game": 22,
+        "moves": 11,
+        "result": "ai",
+        "seed": 6048
+      },
+      {
+        "ai_player": "two",
+        "game": 23,
+        "moves": 12,
+        "result": "ai",
+        "seed": 6049
+      },
+      {
+        "ai_player": "one",
+        "game": 24,
+        "moves": 9,
+        "result": "ai",
+        "seed": 6050
+      },
+      {
+        "ai_player": "two",
+        "game": 25,
+        "moves": 14,
+        "result": "ai",
+        "seed": 6051
+      },
+      {
+        "ai_player": "one",
+        "game": 26,
+        "moves": 11,
+        "result": "ai",
+        "seed": 6052
+      },
+      {
+        "ai_player": "two",
+        "game": 27,
+        "moves": 10,
+        "result": "ai",
+        "seed": 6053
+      },
+      {
+        "ai_player": "one",
+        "game": 28,
+        "moves": 19,
+        "result": "ai",
+        "seed": 6054
+      },
+      {
+        "ai_player": "two",
+        "game": 29,
+        "moves": 10,
+        "result": "ai",
+        "seed": 6055
+      },
+      {
+        "ai_player": "one",
+        "game": 30,
+        "moves": 7,
+        "result": "ai",
+        "seed": 6056
+      },
+      {
+        "ai_player": "two",
+        "game": 31,
+        "moves": 8,
+        "result": "ai",
+        "seed": 6057
+      },
+      {
+        "ai_player": "one",
+        "game": 32,
+        "moves": 9,
+        "result": "ai",
+        "seed": 6058
+      },
+      {
+        "ai_player": "two",
+        "game": 33,
+        "moves": 10,
+        "result": "ai",
+        "seed": 6059
+      },
+      {
+        "ai_player": "one",
+        "game": 34,
+        "moves": 13,
+        "result": "ai",
+        "seed": 6060
+      },
+      {
+        "ai_player": "two",
+        "game": 35,
+        "moves": 8,
+        "result": "ai",
+        "seed": 6061
+      },
+      {
+        "ai_player": "one",
+        "game": 36,
+        "moves": 7,
+        "result": "ai",
+        "seed": 6062
+      },
+      {
+        "ai_player": "two",
+        "game": 37,
+        "moves": 16,
+        "result": "ai",
+        "seed": 6063
+      },
+      {
+        "ai_player": "one",
+        "game": 38,
+        "moves": 9,
+        "result": "ai",
+        "seed": 6064
+      },
+      {
+        "ai_player": "two",
+        "game": 39,
+        "moves": 18,
+        "result": "ai",
+        "seed": 6065
+      }
+    ],
+    "random_wins": 0
+  }
+}

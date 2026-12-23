@@ -1,0 +1,236 @@
+{
+  "2_vs_1": {
+    "draws": 0,
+    "games": 12,
+    "log": [
+      {
+        "game": 0,
+        "result": "strong",
+        "seed": 2233,
+        "strong_first": true
+      },
+      {
+        "game": 1,
+        "result": "strong",
+        "seed": 2234,
+        "strong_first": false
+      },
+      {
+        "game": 2,
+        "result": "strong",
+        "seed": 2235,
+        "strong_first": true
+      },
+      {
+        "game": 3,
+        "result": "strong",
+        "seed": 2236,
+        "strong_first": false
+      },
+      {
+        "game": 4,
+        "result": "strong",
+        "seed": 2237,
+        "strong_first": true
+      },
+      {
+        "game": 5,
+        "result": "strong",
+        "seed": 2238,
+        "strong_first": false
+      },
+      {
+        "game": 6,
+        "result": "strong",
+        "seed": 2239,
+        "strong_first": true
+      },
+      {
+        "game": 7,
+        "result": "strong",
+        "seed": 2240,
+        "strong_first": false
+      },
+      {
+        "game": 8,
+        "result": "strong",
+        "seed": 2241,
+        "strong_first": true
+      },
+      {
+        "game": 9,
+        "result": "strong",
+        "seed": 2242,
+        "strong_first": false
+      },
+      {
+        "game": 10,
+        "result": "strong",
+        "seed": 2243,
+        "strong_first": true
+      },
+      {
+        "game": 11,
+        "result": "strong",
+        "seed": 2244,
+        "strong_first": false
+      }
+    ],
+    "strong": 2,
+    "strong_wins": 12,
+    "weak": 1,
+    "weak_wins": 0
+  },
+  "3_vs_2": {
+    "draws": 0,
+    "games": 12,
+    "log": [
+      {
+        "game": 0,
+        "result": "strong",
+        "seed": 2343,
+        "strong_first": true
+      },
+      {
+        "game": 1,
+        "result": "strong",
+        "seed": 2344,
+        "strong_first": false
+      },
+      {
+        "game": 2,
+        "result": "strong",
+        "seed": 2345,
+        "strong_first": true
+      },
+      {
+        "game": 3,
+        "result": "strong",
+        "seed": 2346,
+        "strong_first": false
+      },
+      {
+        "game": 4,
+        "result": "strong",
+        "seed": 2347,
+        "strong_first": true
+      },
+      {
+        "game": 5,
+        "result": "strong",
+        "seed": 2348,
+        "strong_first": false
+      },
+      {
+        "game": 6,
+        "result": "strong",
+        "seed": 2349,
+        "strong_first": true
+      },
+      {
+        "game": 7,
+        "result": "strong",
+        "seed": 2350,
+        "strong_first": false
+      },
+      {
+        "game": 8,
+        "result": "strong",
+        "seed": 2351,
+        "strong_first": true
+      },
+      {
+        "game": 9,
+        "result": "strong",
+        "seed": 2352,
+        "strong_first": false
+      },
+      {
+        "game": 10,
+        "result": "strong",
+        "seed": 2353,
+        "strong_first": true
+      },
+      {
+        "game": 11,
+        "result": "strong",
+        "seed": 2354,
+        "strong_first": false
+      }
+    ],
+    "strong": 3,
+    "strong_wins": 12,
+    "weak": 2,
+    "weak_wins": 0
+  },
+  "4_vs_3": {
+    "draws": 0,
+    "games": 10,
+    "log": [
+      {
+        "game": 0,
+        "result": "strong",
+        "seed": 2453,
+        "strong_first": true
+      },
+      {
+        "game": 1,
+        "result": "strong",
+        "seed": 2454,
+        "strong_first": false
+      },
+      {
+        "game": 2,
+        "result": "strong",
+        "seed": 2455,
+        "strong_first": true
+      },
+      {
+        "game": 3,
+        "result": "strong",
+        "seed": 2456,
+        "strong_first": false
+      },
+      {
+        "game": 4,
+        "result": "strong",
+        "seed": 2457,
+        "strong_first": true
+      },
+      {
+        "game": 5,
+        "result": "strong",
+        "seed": 2458,
+        "strong_first": false
+      },
+      {
+        "game": 6,
+        "result": "strong",
+        "seed": 2459,
+        "strong_first": true
+      },
+      {
+        "game": 7,
+        "result": "strong",
+        "seed": 2460,
+        "strong_first": false
+      },
+      {
+        "game": 8,
+        "result": "strong",
+        "seed": 2461,
+        "strong_first": true
+      },
+      {
+        "game": 9,
+        "result": "strong",
+        "seed": 2462,
+        "strong_first": false
+      }
+    ],
+    "strong": 4,
+    "strong_wins": 10,
+    "weak": 3,
+    "weak_wins": 0
+  }
+}
